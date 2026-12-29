@@ -1,0 +1,1 @@
+var e=typeof matchMedia<`u`&&matchMedia(`(hover: none)`).matches,t=(t,n=Math.min(t,1.25))=>Math.min(e?n:t,devicePixelRatio||1);export{t as n,e as t};
